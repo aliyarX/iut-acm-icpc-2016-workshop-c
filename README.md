@@ -1,2 +1,39 @@
-# iut-acm-icpc-2016-workshop-c
-Standard C11 implementations of graph, greedy, dynamic programming, and combinatorics problems from the 2017 IUT ACM preparation workshop (taught by Saleh Ashkboos).
+# IUT ACM Workshop Practice & Examples (2017) — C11
+
+Personal C11 practice solutions and algorithmic examples compiled from an ACM/ICPC preparation workshop I attended at Isfahan University of Technology (IUT) in 2017, taught by [Saleh Ashkboos](https://scholar.google.com/citations?user=N3RteqgAAAAJ&hl=en).
+
+This repository contains self-solved practice exercises and reference implementations from the workshop rather than official contest problem sets. All solutions are written in pure standard C11 without external libraries, focusing on manual memory management, custom data structures, and optimal asymptotic complexity.
+
+## Practice Index
+
+| # | Problem | Category | Time Complexity | Space Complexity |
+|---|---------|----------|-----------------|------------------|
+| 01 | [Shortest Path Network](problems/01_shortest_path_network/) | Graph Theory (Dijkstra + Binary Heap) | O((V + E) log V) | O(V + E) |
+| 02 | [Minimum Spanning Network](problems/02_minimum_spanning_network/) | Graph Theory (Kruskal + DSU) | O(E log E) | O(V + E) |
+| 03 | [Interval Scheduling](problems/03_interval_scheduling/) | Greedy Algorithms | O(N log N) | O(N) |
+| 04 | [Resource Allocation](problems/04_knapsack_budget/) | Dynamic Programming (0/1 Knapsack) | O(N * W) | O(W) |
+
+## Build and Run
+
+Requires `gcc` (C11 support).
+
+Compile all solutions:
+```bash
+make
+```
+
+Run automated checks against all sample test cases:
+```bash
+make test
+```
+
+Compile and run a single problem manually:
+```bash
+gcc -O2 -Wall -Wextra -std=c11 problems/01_shortest_path_network/solution.c -o sol01
+./sol01 < problems/01_shortest_path_network/sample_in.txt
+```
+
+Clean compiled binaries:
+```bash
+make clean
+```
