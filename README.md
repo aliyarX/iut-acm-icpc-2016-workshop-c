@@ -1,6 +1,6 @@
-# IUT ACM Workshop Practice & Examples (2017) — C11
+# IUT ACM Workshop Practice & Examples (2016) — C11
 
-Personal C11 practice solutions and algorithmic examples compiled from an ACM/ICPC preparation workshop I attended at Isfahan University of Technology (IUT) in 2017, taught by [Saleh Ashkboos](https://scholar.google.com/citations?user=N3RteqgAAAAJ&hl=en).
+Personal C11 practice solutions and algorithmic examples compiled from an ACM/ICPC preparation workshop I attended at Isfahan University of Technology (IUT) in 2016, taught by [Saleh Ashkboos](https://scholar.google.com/citations?hl=en&user=N3RteqgAAAAJ&view_op=list_works&sortby=pubdate).
 
 This repository contains self-solved practice exercises and reference implementations from the workshop rather than official contest problem sets. All solutions are written in pure standard C11 without external libraries, focusing on manual memory management, custom data structures, and optimal asymptotic complexity.
 
@@ -12,6 +12,7 @@ This repository contains self-solved practice exercises and reference implementa
 | 02 | [Minimum Spanning Network](problems/02_minimum_spanning_network/) | Graph Theory (Kruskal + DSU) | O(E log E) | O(V + E) |
 | 03 | [Interval Scheduling](problems/03_interval_scheduling/) | Greedy Algorithms | O(N log N) | O(N) |
 | 04 | [Resource Allocation](problems/04_knapsack_budget/) | Dynamic Programming (0/1 Knapsack) | O(N * W) | O(W) |
+| 05 | [Khayyam-Pascal Triangle](problems/05_khayyam_pascal_triangle/) | Combinatorics / Dynamic Programming | O(N^2) | O(N) |
 
 ## Build and Run
 
