@@ -1,0 +1,20 @@
+Problem 03: Interval Scheduling
+Time Limit: 1.0s | Memory Limit: 256 MB
+
+Statement:
+You are given N candidate talks for a single lecture hall, each specified by a
+start time L_i and finish time R_i (L_i < R_i). Two talks may both be scheduled
+if one finishes at or before the other begins (R_a <= L_b). Find the maximum
+number of talks that can be scheduled without overlap.
+
+Input:
+- First line: integer N (1 <= N <= 200000).
+- Next N lines: two integers L_i and R_i (-10^9 <= L_i < R_i <= 10^9).
+
+Output:
+- A single integer: the maximum number of non-overlapping talks.
+
+Approach:
+Sort intervals by ascending finish time (earliest-finish-time greedy rule) and
+iteratively select each interval whose start time is >= the last selected finish time.
+Time complexity: O(N log N).
