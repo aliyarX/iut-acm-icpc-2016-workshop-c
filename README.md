@@ -1,7 +1,7 @@
 # IUT ACM Workshop Practice & Examples (2016) — C11
 
 <p align="center">
-  <img src="assets/acm-banner.png" alt="IUT ACM/ICPC Workshop 2016 Banner" width="80%">
+  <img src="assets/acm-banner.png" alt="IUT ACM/ICPC Workshop 2016 Banner" width="40%">
 </p>
 
 Personal C11 practice solutions and algorithmic examples compiled from an ACM/ICPC preparation workshop I attended at Isfahan University of Technology (IUT) in 2016, taught by [Saleh Ashkboos](https://scholar.google.com/citations?hl=en&user=N3RteqgAAAAJ&view_op=list_works&sortby=pubdate).
