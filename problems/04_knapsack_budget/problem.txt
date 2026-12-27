@@ -1,0 +1,19 @@
+Problem 04: Resource Allocation (0/1 Knapsack)
+Time Limit: 1.0s | Memory Limit: 256 MB
+
+Statement:
+You have N distinct computational tasks and a total resource budget W. Each task
+i requires resource weight w_i and yields utility value v_i. Each task can be
+selected at most once. Find the maximum total utility achievable without
+exceeding budget W.
+
+Input:
+- First line: two integers N and W (1 <= N <= 500, 1 <= W <= 100000).
+- Next N lines: two integers w_i and v_i (1 <= w_i <= W, 0 <= v_i <= 10^9).
+
+Output:
+- A single integer: the maximum total utility value.
+
+Approach:
+Space-optimized 1D bottom-up dynamic programming iterating capacities downward
+from W to w_i for each item. Time complexity: O(N * W), Space complexity: O(W).
