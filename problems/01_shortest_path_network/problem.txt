@@ -1,0 +1,18 @@
+Problem 01: Shortest Path Network
+Time Limit: 1.0s | Memory Limit: 256 MB
+
+Statement:
+Given a directed weighted graph with N vertices (numbered 1 to N) and M edges
+with non-negative weights, find the minimum total weight of a path from a
+source vertex S to a target vertex T. If T is unreachable from S, print -1.
+
+Input:
+- First line: four integers N, M, S, T (1 <= N <= 100000, 0 <= M <= 200000, 1 <= S, T <= N).
+- Next M lines: three integers u, v, w representing a directed edge u -> v with weight w (0 <= w <= 10^9).
+
+Output:
+- A single integer: the shortest distance from S to T, or -1 if no path exists.
+
+Approach:
+Dijkstra's algorithm implemented with an adjacency list and a dynamically resized
+binary min-heap. Time complexity: O((N + M) log N).
