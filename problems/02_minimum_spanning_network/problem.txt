@@ -1,0 +1,19 @@
+Problem 02: Minimum Spanning Network
+Time Limit: 1.0s | Memory Limit: 256 MB
+
+Statement:
+A campus has N buildings (numbered 1 to N) and M candidate bidirectional fiber
+links, each with an installation cost. Determine the minimum total cost needed
+to connect all N buildings into a single connected network. If it is impossible
+to connect all buildings, print IMPOSSIBLE.
+
+Input:
+- First line: two integers N and M (1 <= N <= 100000, 0 <= M <= 200000).
+- Next M lines: three integers u, v, w (1 <= u, v <= N, 0 <= w <= 10^9).
+
+Output:
+- Minimum total spanning cost, or IMPOSSIBLE.
+
+Approach:
+Kruskal's algorithm using qsort and a Disjoint Set Union (Union-Find) structure
+with path compression and union by rank. Time complexity: O(M log M).
