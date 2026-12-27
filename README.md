@@ -6,6 +6,8 @@
 
 Personal C11 practice solutions and algorithmic examples compiled from an ACM/ICPC preparation workshop I attended at Isfahan University of Technology (IUT) in 2016, taught by [Saleh Ashkboos](https://scholar.google.com/citations?hl=en&user=N3RteqgAAAAJ&view_op=list_works&sortby=pubdate).
 
+<!-- https://news.iut.ac.ir/fa/news/29444 -->
+
 This repository contains self-solved practice exercises and reference implementations from the workshop rather than official contest problem sets. All solutions are written in pure standard C11 without external libraries, focusing on manual memory management, custom data structures, and optimal asymptotic complexity.
 
 ## Practice Index
