@@ -1,0 +1,21 @@
+Problem 05: Khayyam-Pascal Triangle
+Time Limit: 1.0s | Memory Limit: 256 MB
+
+Statement:
+Given an integer N, generate and print the first N rows of the Khayyam-Pascal
+triangle (rows 0 through N - 1), where the j-th entry of row i is the binomial
+coefficient C(i, j).
+
+Input:
+- A single integer N (1 <= N <= 60).
+
+Output:
+- N lines. Line i (0-indexed) contains i + 1 space-separated integers representing
+  C(i, 0), C(i, 1), ..., C(i, i) with no trailing spaces.
+
+Approach:
+Space-optimized 1D dynamic programming using Pascal's identity:
+C(i, j) = C(i - 1, j - 1) + C(i - 1, j).
+Updating the single row array in-place from right to left computes each row in
+O(N) space without intermediate multiplication overflow.
+Time complexity: O(N^2), Space complexity: O(N).
